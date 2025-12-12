@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vestige Agri Products — Zoom-Style Presentation</title>
+    <link rel="shortcut icon"
+        href="https://prd-vestige-cms.s3.ap-southeast-1.amazonaws.com/home_banner_11_7581fae173.jpg"
+        type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --accent: #1b7a2a;
+            --muted: #6c757d
+        }
+
+        body {
+            background: #f7fbf7;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial
+        }
+
+        .presentation {
+            max-width: 1100px;
+            margin: 24px auto
+        }
+
+        .slide {
+            min-height: 64vh;
+            display: flex;
+            align-items: center
+        }
+
+        .hero {
+            background: linear-gradient(90deg, rgba(27, 122, 42, 0.06), rgba(255, 255, 255, 0.02));
+            border-left: 4px solid var(--accent)
+        }
+
+        .prod-badge {
+            background: var(--accent);
+            color: #fff;
+            padding: 6px 10px;
+            border-radius: 6px;
+            font-weight: 600
+        }
+
+        .small-muted {
+            color: var(--muted)
+        }
+
+        .product-panel {
+            background: #fff;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 6px 18px rgba(20, 40, 20, 0.04)
+        }
+
+        .specs dt {
+            width: 40%;
+            display: inline-block;
+            font-weight: 600
+        }
+
+        .specs dd {
+            display: inline-block;
+            margin: 0 0 8px 0
+        }
+
+        .nav-present {
+            position: fixed;
+            right: 20px;
+            bottom: 20px
+        }
+
+        .notes {
+            background: #fff;
+            border-radius: 10px;
+            padding: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
+        }
+
+        @media (max-width:767px) {
+            .slide {
+                min-height: 78vh
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="presentation container">
+
+        <!-- Header / Title slide -->
+        <div id="mainCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-inner">
+
+                <!-- Cover Slide -->
+                <div class="carousel-item active">
+                    <section class="slide hero p-4">
+                        <div class="row g-4">
+                            <div class="col-md-7 d-flex flex-column justify-content-center">
+                                <h1 class="display-6 mb-2">Vestige Agri — Product Presentation</h1>
+                                <p class="lead" style="font-family: 'Times New Roman', Times, serif;">Agriculture is the
+                                    backbone of global food supply and it is
+                                    also one of the driving forces of economic growth as well. This is the reason why
+                                    our agriculture category is focused on providing the best quality products that can
+                                    help farmers enhance crop yield and embrace sustainability. Vestige Agriculture
+                                    products are effective for agriculture, horticulture, floriculture and can also be
+                                    used for ornamental gardening as well. So, whether you are a small-scale farmer or
+                                    you have a large agricultural enterprise, using Vestige products can optimise the
+                                    requirement for every stage of farming (Crops/Vegetables/Fruits) and maximise the
+                                    yield.
+
+                                </p>
+
+                                <div class="my-3">
+                                    <span class="prod-badge">AGRI Product Knowledge = Unlimited Market!
+                                    </span>
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-5 d-flex align-items-center justify-content-center">
+                                <div class="product-panel text-center w-100">
+                                    <img src="https://prd-vestige-cms.s3.ap-southeast-1.amazonaws.com/home_banner_4_91cd1921f8.jpg"
+                                        height="150px" alt="">
+                                    <hr>
+                                    <h5 class="mb-1">VESTIGE AGRI PRODUTS </h5> <br>
+                                    <p class="small-muted mb-0">
+                                    <p style="font-family: 'Times New Roman', Times, serif; font-weight: 400;">
+                                        ప్రపంచ ఆహార సరఫరా వ్యవస్థకు హృదయం — వ్యవసాయం. రైతు అభివృద్ధే దేశ అభివృద్ధి. ఈ
+                                        దృష్టితోనే వెస్టీజ్ అగ్రి ఉత్పత్తులు రైతుల కోసం ప్రత్యేకంగా రూపొదించబడ్డాయి.
+                                        పంటలు ఆరోగ్యంగా పెరగడం, దిగుబడి పెరగడం, నేల శక్తి మెరగడం—ఇవి అన్నీ మా అగ్రి
+                                        ఉత్పత్తుల ముఖ్య ప్రయోజనాలు.
+                                        పంటలు, కూరగాయలు, పండ్లు—ఏది సాగు చేసినా, చిన్న రైతులు అయినా పెద్ద రైతులు
+                                        అయినా—వెస్టీజ్ అగ్రి పరిష్కారాలు మీ వ్యవసాయాన్ని తదుపరి స్థాయికి తీసుకెళ్తాయి.
+                                    </p>
+
+                                    </p> <br>
+                                    <h5 class="mb-1">Shivarth Dronachary </h5>
+                                    <p id="sessionTime"></p>
+
+                                    <script>
+                                        const today = new Date();
+                                        const options = { day: '2-digit', month: 'short', year: 'numeric' };
+                                        const formattedDate = today.toLocaleDateString('en-GB', options);
+
+                                        document.getElementById("sessionTime").innerHTML =
+                                            `📅 ${formattedDate} | ⏰ 7:30 PM`;
+                                    </script>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- AGRI HUMIC Slide -->
+                <div class="carousel-item">
+                    <section class="slide p-4">
+                        <div class="row g-4">
+                            <div class="col-lg-9 d-flex align-items-start">
+                                <div class="product-panel w-100">
+                                    <h3 class="mb-1">AGRI HUMIC <small class="small-muted">(Humic Acid • Fulvic Acid •
+                                            Humin)</small></h3>
+                                    <p class="small-muted">Natural humic substances to improve soil health, seed vigour
+                                        and crop yield with visible greener leaves.</p>
+                                    <p>అగ్రి హ్యూమిక్ అనేది సహజమైన హ్యూమిక్ పదార్థాల సారం. ఇందులో ఉండే ముఖ్య పదార్థాలు:
+                                        <br>
+                                        ✔ Humic Acid <br>
+                                        ✔ Fulvic Acid <br>
+                                        ✔ Humin <br>
+                                        ఇవి నేలలో సహజ హ్యూమస్ నుండి తీసుకునే పదార్థాలు.
+                                    </p>
+                                    <ul style="font-weight: bold;">Humic Acid :
+                                        <li style="font-weight: 200;"> Humic substances are organic compounds formed
+                                            from the decomposition of
+                                            plant and animal matter over millennia. They play a crucial role in soil
+                                            chemistry and biology, with major components including humic acids, fulvic
+                                            acids, and humin</li>
+                                    </ul>
+                                    <ul style="font-weight: bold;"> Fulvic Acid :
+                                        <li style="font-weight: 200;">Fulvic acid is a group of chemicals found in
+                                            soils, lakes, and compost, and
+                                            extracted to form a supplement. It may support immune and brain function.
+
+                                        </li>
+                                    </ul>
+                                    <ul style="font-weight: bold;"> Humin:
+
+                                        <li style="font-weight: 200;">
+                                            Humin is the most stable, dark-colored organic matter in soil that improves
+                                            soil
+                                            structure, fertility, and water-holding capacity.
+                                        </li>
+                                    </ul>
+                                    <h6 class="mt-3"><i style="color: red;">Key Benefits</i></h6>
+                                    <ul>
+                                        <li>Accelerates vegetative growth & leaf vigour</li>
+                                        <li>Increases yield by <strong>5–20%</strong></li>
+                                        <li>Improves seed germination and root growth</li>
+                                        <li>Enhances soil porosity and fertility</li>
+                                    </ul>
+
+                                    <h6 class="mt-3"><b><i style="color: red;">Dosage & Application</i></b></h6>
+                                    <dl class="specs">
+                                        <dt>Granules (Soil)</dt>
+                                        <dd>5 kg / acre or 100–150 g / plant for perennials</dd>
+                                        <dt>Seed treat</dt>
+                                        <dd>2–5 ml / kg</dd> <br>
+                                        <dt>Root dip</dt>
+                                        <dd>5 ml / L</dd> <br>
+                                        <dt>Foliar spray</dt>
+                                        <dd>2–3 ml / L (spray twice in 90–120 day cycle)</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 d-flex align-items-center justify-content-center">
+                                <div class="text-center w-100">
+                                    <div class="mb-3">
+                                        <img src="data:image/jpeg;base64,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"
+                                            alt="">
+                                    </div>
+                                    <div class="card p-3">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <div class="fw-bold">Qty:</div>
+                                                <div class="small-muted">500 ml / 5 kg</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="fw-bold">DP</div>
+                                                <div class="small-muted">₹580 (500 ml) / ₹740 (5 kg)</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="mt-3 small text-muted">Tip: Use with fertilizers for better uptake.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- AGRI PROTEK Slide -->
+                <div class="carousel-item">
+                    <section class="slide p-4">
+                        <div class="row g-4">
+                            <div class="col-lg-9 order-lg-2 d-flex align-items-start">
+                                <div class="product-panel w-100">
+                                    <h3 class="mb-1">AGRI PROTEK <small class="small-muted">(Crop Protection •
+                                            Bio-enhancer)</small></h3>
+                                    <p class="small-muted">A bio-enhancer which boosts chlorophyll, provides microbial
+                                        inoculants and strengthens plant immunity against common fungal & bacterial
+                                        diseases.</p>
+                                    <ul>
+                                        <li>
+                                            అగ్రి ప్రోటెక్ ఒక ప్రత్యేకమైన వ్యవసాయ బయో-ఎన్హాన్సర్. ఇది మొక్కల్లో <br>
+                                            ✔ క్లోరోఫిల్ స్థాయిని పెంచుతుంది <br>
+                                            ✔ వ్యాధులను అణచివేసే సూక్ష్మజీవ ఇనాక్యూలెంట్‌గా పనిచేస్తుంది <br>
+                                            ✔ పంటలకు సహజ జీవ రక్షణ (Bio-Control) అందిస్తుంది <br>
+                                            ✔ పూర్తిగా సేంద్రీయ ఉత్పత్తి
+                                        </li>
+                                    </ul>
+
+                                    <h6 class="mt-3" style="color: red;">Key Benefits</h6>
+                                    <ul>
+                                        <li>Increases disease resistance (blasts, brown leaf spot, leaf spot, stem
+                                            issues)</li>
+                                        <li>Protects from heat/drought stress</li>
+                                        <li>Improves plant vigour & health</li>
+                                    </ul>
+
+                                    <h6 class="mt-3" style="color: red;">Dosage & Application</h6>
+                                    <dl class="specs">
+                                        <dt>Soil</dt>
+                                        <dd>500 g – 1 kg / acre , 5 kg అగ్రి హ్యూమిక్ గ్రాన్యుల్స్‌తో కలిపి వాడవచ్చు
+                                        </dd> <br>
+                                        <dt>Seed treat</dt>
+                                        <dd>5–10 g / kg</dd> <br>
+                                        <dt>Root dip</dt>
+                                        <dd>10–15 g / L</dd> <br>
+                                        <dt>Foliar spray</dt>
+                                        <dd>2–3 g / L (2 sprays per cycle)</dd>
+                                        <dt style="color: red;">వాడే సమయం:
+                                        </dt>
+                                        <dd>✔ పంట చక్రంలో 2 సార్లు <br>
+
+                                            విత్తనం వేసిన 20–30 రోజుల తర్వాత <br>
+
+                                            పువ్వుల దశకు 20 రోజుల ముందు <br>
+
+                                            👉 అగ్రి ప్రోటెక్‌ని ఒంటరిగా లేదా అవసరమైతే ఇతర ఎరువులతో కలిపి వాడవచ్చు.</dd>
+
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 order-lg-1 d-flex align-items-center justify-content-center">
+                                <div class="text-center w-100">
+                                    <div class="mb-3">
+                                        <img src="https://vestdata.s3.ap-southeast-1.amazonaws.com/images/product-detail/2770.png"
+                                            alt="">
+                                    </div>
+                                    <div class="card p-3">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <div class="fw-bold">Pack</div>
+                                                <div class="small-muted">250 g / 500 g</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="fw-bold">DP</div>
+                                                <div class="small-muted">₹630 (250 g) / ₹1250 (500 g)</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 small text-muted">Tip: Use preventive sprays at early crop stages
+                                        for best results.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- AGRI 82 Slide -->
+                <div class="carousel-item">
+                    <section class="slide p-4">
+                        <div class="row g-4">
+                            <div class="col-lg-9 d-flex align-items-start">
+                                <div class="product-panel w-100">
+                                    <h3 class="mb-1">AGRI 82 <small class="small-muted">(Non-ionic Spreader • 82%
+                                            Active)</small></h3>
+                                    <p class="small-muted">Powerful non-ionic spray supporting solution that improves
+                                        spreading, wetting and penetration of pesticides & foliar nutrients.</p>
+                                    <p>
+                                        వెస్టీజ్ అగ్రి 82 అనేది 82% Active Ingredients ఉన్న అత్యంత గాఢమైన Non-Ionic
+                                        Spray Supporting Solution.
+                                        <br>
+                                    </p>
+                                    ఇది:
+                                    <li> ✔ ఫైటోటాక్సిక్ కాదు </li>
+                                    <li>✔ పర్యావరణానికి సురక్షితం</li>
+                                    <li> ✔ పురుగుమందులు, శిలీంద్రనాశకాలు, కలుపు సంహారకాలు మరియు అన్ని వ్యవసాయ రసాయనాలతో
+                                        కలిపి ఉపయోగించవచ్చు </li>
+                                    <li> ✔ పూర్తి మిశ్రమంగా పరిష్కారం అందిస్తుంది </li>
+
+
+                                    <h6 class="mt-3" style="color: red;">Key Benefits</h6>
+                                    <ul>
+                                        <li>Improves spray coverage and droplet spread</li>
+                                        <li>Enhances penetration into leaf surface</li>
+                                        <li>Compatible with most agri-chemicals and Vestige products</li>
+                                    </ul>
+                                    <h4 class="mt-4">🌾 అగ్రి 82 ముఖ్యమైన విధులు (Functions)</h4>
+                                    <h6 class="mt-3" style="color: red;">Dosage & Application</h6>
+                                    <ul>
+                                        <li><strong>Activator</strong> – Spray effect ని 2–3 రెట్లు పెంచుతుంది.</li>
+                                        <li><strong>Super Wetting Agent (Spider Tadi)</strong> – స్ప్రే ద్రావణం ఆకులపై
+                                            సమంగా తగిలేలా చేస్తుంది.</li>
+                                        <li><strong>Uniform Spreader</strong> – ద్రావణం మొక్కల మొత్తం ఉపరితలంపై సమానంగా
+                                            పంచుతుంది.</li>
+                                        <li><strong>Improves Penetration</strong> – వివిధ రకాల నేలలో కూడా రసాయనాల
+                                            ప్రభావం పెరగడానికి సహాయపడుతుంది.</li>
+                                    </ul>
+
+                                    <dl class="specs">
+                                        <dt>Foliar (normal)</dt>
+                                        <dd>5–10 ml / 15 L</dd> <br>
+                                        <dt>Foliar (strong)</dt>
+                                        <dd>15–20 ml / 15 L</dd> <br>
+                                        <dt>Seed treat</dt>
+                                        <dd>3–4 ml / kg</dd> <br>
+                                        <dt>Drip</dt>
+                                        <dd>160–200 ml / acre</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 d-flex align-items-center justify-content-center">
+                                <div class="text-center w-100">
+                                    <div class="mb-3">
+                                        <img src="https://vestdata.s3.ap-southeast-1.amazonaws.com/images/product-detail/26015A.jpg"
+                                            alt="" height="350px">
+                                    </div>
+                                    <div class="card p-3">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <div class="fw-bold">Sizes</div>
+                                                <div class="small-muted">100 ml x3 / 500 ml / 5 L</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="fw-bold">Example DP</div>
+                                                <div class="small-muted">₹372 / ₹525 / ₹4200</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 small text-muted">Tip: Use with compatibility test for new tank-mix
+                                        partners.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- AGRI AQUAGEL Slide -->
+                <div class="carousel-item">
+                    <section class="slide p-4">
+                        <div class="row g-4">
+                            <div class="col-lg-8 order-lg-2 d-flex align-items-start">
+                                <div class="product-panel w-100">
+                                    <h3 class="mb-1">AGRI AQUAGEL <small class="small-muted">(Super Absorbent Polymer •
+                                            500x Water Holding)</small></h3>
+                                    <p class="small-muted">Organic super-absorbent polymer that stores water & nutrients
+                                        in the root zone to reduce irrigation & fertilizer costs while preventing
+                                        erosion.</p>
+                                    <div
+                                        style="font-weight: 300; font-family: 'Times New Roman', Times, serif; color: #0f2112;">
+                                        <h3>🌾 వ్యవసాయంలోని ప్రధాన సమస్యలు</h3>
+                                        <ul>
+                                            <li>నీటి సంక్షోభం , నేల పోషకాల లీకేజ్ (Leaching)</li>
+                                            <li>నేల కోత (Soil Erosion), తక్కువ వర్షపాతం</li>
+                                            <li>కరువు పరిస్థితులు, అధిక వర్షపాతం వల్ల పోషకాల నష్టం</li>
+                                        </ul>
+
+                                        <h3>అగ్రి అక్వాజెల్ అందించే పరిష్కారం</h3>
+                                        <ul>
+                                            <li>✔ మట్టిలో నీటిని శోషించి పరిరక్షిస్తుంది</li>
+                                            <li>✔ అవసరమైనప్పుడు మొక్కలు నిల్వ నీటిని తీసుకుని జీవిస్తాయి</li>
+                                            <li>✔ అధిక వర్షపాతం లో పోషకాలను బంధించి లీకేజ్‌ను తగ్గిస్తుంది</li>
+                                            <li>✔ నేల కణాలను బంధించి మట్టి కోతను అరికడుతుంది</li>
+                                            <li>✔ నేల తడిని నిలుపుకుని వేర్ల పెరుగుదలకి సహాయపడుతుంది</li>
+                                        </ul>
+
+                                        <h4 style="color: red;"> 🌿 AGRI AQUAGEL ప్రయోజనాలు</h4>
+                                        <ul>
+                                            <li><strong>💧 500x Water Holding Capacity</strong><br>
+                                                → అతి తక్కువ నీటితో ఎక్కువ పెరుగుదల
+                                            </li>
+                                            <li><strong>💸 40% Fertilizer Saving</strong><br>
+                                                → పోషకాలు మట్టిలో నిల్వ అవ్వడం వల్ల ఎరువు ఖర్చు తగ్గుతుంది.
+                                            </li>
+                                            <li><strong>🌱 Better Root & Shoot Development</strong><br>
+                                                → తడి నేల వల్ల వేర్లు బలంగా అంగురించబడతాయి.
+                                            </li>
+                                            <li><strong>🌍 Soil Erosion Control</strong><br>
+                                                → గాలి, వర్షపు ప్రవాహం వల్ల నేల కదలకుండా కాపాడుతుంది.
+                                            </li>
+                                            <li><strong>🌞 Drought Protection</strong><br>
+                                                → నీరు నిల్వ ఉండడం వల్ల కరువు సమయంలో కూడా పంటలు జీవిస్తాయి.
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <h6 class="mt-3" style="color: red;">Dosage & Application</h6>
+                                    <dl class="specs">
+                                        <dt>Field</dt>
+                                        <dd>1–2 kg / acre</dd> <br>
+                                        <dt>Per tree/plant</dt>
+                                        <dd>40–50 g per planting hole</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 order-lg-1 d-flex align-items-center justify-content-center">
+                                <div class="text-center w-100">
+                                    <div class="mb-3">
+                                        <img src="https://vestdata.s3.ap-southeast-1.amazonaws.com/images/product-detail/26022.jpg"
+                                            alt="" height="400px">
+                                    </div>
+                                    <div class="card p-3">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <div class="fw-bold">Pack</div>
+                                                <div class="small-muted">1 kg</div>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="fw-bold">DP</div>
+                                                <div class="small-muted">₹1800</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 small text-muted">Tip: Mix into planting hole or topsoil layer for
+                                        best water retention.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+            <!-- Indicators -->
+            <div class="carousel-indicators mt-3">
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Cover"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Humic"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Protek"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3" aria-label="82"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="4" aria-label="Aquagel"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="5" aria-label="Summary"></button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Small helper: download current HTML file
+        function downloadHTML() {
+            const content = `<!doctype html>` + document.documentElement.outerHTML;
+            const blob = new Blob([content], { type: 'text/html' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'vestige-agri-presentation.html';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+        }
+
+        // Keyboard navigation (left/right) for presenter convenience
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'ArrowRight') document.querySelector('#mainCarousel').querySelector('.carousel-control-next').click();
+            if (e.key === 'ArrowLeft') document.querySelector('#mainCarousel').querySelector('.carousel-control-prev').click();
+        });
+    </script>
+</body>
+
+</html>
